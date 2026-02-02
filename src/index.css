@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&family=Manrope:wght@200..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-white/5 rounded-xl p-6 backdrop-blur-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-black font-bold px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors;
+  }
+  
+  .btn-ghost {
+    @apply hover:bg-white/5 text-text-secondary hover:text-white px-4 py-2 rounded-lg transition-colors;
+  }
+}
